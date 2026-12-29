@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm IndigoBeacon98
 
-<!--
-**IndigoBeacon98/IndigoBeacon98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · SQL
 
-Here are some ideas to get you started:
+> Greetings! I'm an ML engineer. Mostly Julia. Loves drums. Speaks Danish & Lithuanian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** SQL, Python, C & Linux, Rust, Swift, TypeScript & Next.js
+
+### Quick intro
+
+- 🌱 Learning French and Catalan
+- 🔭 Currently building my dotfiles
+- 💬 Ask me about CSS
+- ⚡ Big on swimming
+
+_That's all for now — have a great day._
